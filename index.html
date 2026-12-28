@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pandey Universe - useful digital products, including an AI-powered MSME operating cockpit and a stock trading platform.">
+  <meta name="theme-color" content="#f0f8ff">
+  <title>Pandey Universe - Digital Products</title>
+  <link rel="icon" href="Pandey_Universe_logo.webp" type="image/webp">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="logo" href="#home" aria-label="Pandey Universe home">
+        <img src="Pandey_Universe_logo.webp" alt="">
+        <span>Pandey Universe</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+      </nav>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation menu" aria-controls="navLinks" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <span class="hero-pill reveal">Thoughtful software. Practical impact.</span>
+        <h1 class="hero-title reveal reveal-delay-1">Welcome to<br><span class="accent">Pandey Universe</span></h1>
+        <p class="hero-sub reveal reveal-delay-2">A collection of digital products designed to make business operations and investing clearer, simpler, and more useful.</p>
+        <div class="hero-cta reveal reveal-delay-3">
+          <a href="#projects" class="btn-primary">Explore Projects</a>
+          <a href="https://kaushlendraportfolio.netlify.app/" class="btn-ghost" target="_blank" rel="noopener noreferrer">View Portfolio</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <span class="section-pill">About</span>
+            <h2 class="section-title">Built for real-world use</h2>
+          </div>
+          <p class="about-desc reveal reveal-delay-1">Pandey Universe brings together web applications built around practical needs-from helping small businesses manage daily operations to giving investors a clear view of their portfolios.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-pill">Projects</span>
+          <h2 class="section-title">Explore the universe</h2>
+          <p class="section-intro">Two products, each built to solve a different everyday challenge.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <a class="project-image-link" href="https://msme-cockpit.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Pandey MSME AI Operating Cockpit">
+              <img class="project-image" src="Pandey_MSME_AI_Operating_Cockpit.webp" alt="Pandey MSME AI Operating Cockpit" loading="lazy">
+            </a>
+            <div class="project-content">
+              <div class="card-top">
+                <div>
+                  <span class="card-type">Multi-tenant SaaS</span>
+                  <h3 class="card-title">Pandey MSME AI Operating Cockpit</h3>
+                </div>
+              </div>
+              <p class="card-desc">A business operations platform for small Indian businesses, replacing paper billing, stock counts, and credit notebooks with GST-aware invoicing and atomic inventory updates. Role-based access and an AI microservice support reorder alerts and 30/90-day cash-flow forecasts.</p>
+              <div class="tech-list" aria-label="Technologies">
+                <span>React</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span><span>FastAPI</span><span>Docker</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn-card" href="https://msme-cockpit.vercel.app/" target="_blank" rel="noopener noreferrer">Open Site <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal-delay-1">
+            <a class="project-image-link" href="https://pandey-trading.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Pandey Stock Trading Platform">
+              <img class="project-image" src="Pandey_Stock_Trading_Platform.webp" alt="Pandey Stock Trading Platform" loading="lazy">
+            </a>
+            <div class="project-content">
+              <div class="card-top">
+                <div>
+                  <span class="card-type">Full-Stack Web App</span>
+                  <h3 class="card-title">Pandey Stock Trading Platform</h3>
+                </div>
+              </div>
+              <p class="card-desc">An investing and stocks dashboard with an interactive trading view, portfolio holdings, and order management. Clean data visualizations and a responsive interface make the platform easy to use across screens.</p>
+              <div class="tech-list" aria-label="Technologies">
+                <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB Atlas</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn-card" href="https://pandey-trading.vercel.app" target="_blank" rel="noopener noreferrer">Open Site <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#home">Pandey Universe</a>
+      <span>Digital products built with purpose.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
